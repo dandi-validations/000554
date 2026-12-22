@@ -1,0 +1,69 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:32:33,330 [    INFO] Validating 36 files
+2026-12-22 14:32:44,908 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:32:44,971 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:32:45,819 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:32:45,950 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:32:46,095 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:32:46,670 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:32:46,871 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:32:46,885 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:32:48,380 [    INFO] [1/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T143506_ecephys.nwb: 5 issues
+2026-12-22 14:32:50,226 [    INFO] [2/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T135649_ecephys.nwb: 5 issues
+2026-12-22 14:32:50,878 [    INFO] [3/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T135846_ecephys.nwb: 5 issues
+2026-12-22 14:32:51,226 [    INFO] [4/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T141318_ecephys.nwb: 5 issues
+2026-12-22 14:32:51,684 [    INFO] [5/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T140516_ecephys.nwb: 5 issues
+2026-12-22 14:32:51,705 [    INFO] [6/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T142019_ecephys.nwb: 5 issues
+2026-12-22 14:32:51,952 [    INFO] [7/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T140744_ecephys.nwb: 5 issues
+2026-12-22 14:32:52,046 [    INFO] [8/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T143729_ecephys.nwb: 5 issues
+2026-12-22 14:32:55,722 [    INFO] [9/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T143955_ecephys.nwb: 5 issues
+2026-12-22 14:32:57,264 [    INFO] [10/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T144133_ecephys.nwb: 5 issues
+2026-12-22 14:32:58,771 [    INFO] [11/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T135107_ecephys.nwb: 5 issues
+2026-12-22 14:32:59,038 [    INFO] [12/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T142315_ecephys.nwb: 5 issues
+2026-12-22 14:32:59,442 [    INFO] [13/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T144734_ecephys.nwb: 5 issues
+2026-12-22 14:32:59,585 [    INFO] [14/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T140226_ecephys.nwb: 5 issues
+2026-12-22 14:32:59,651 [    INFO] [15/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T134931_ecephys.nwb: 5 issues
+2026-12-22 14:33:00,089 [    INFO] [16/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T140942_ecephys.nwb: 5 issues
+2026-12-22 14:33:03,035 [    INFO] [17/36] sub-YBT-Rat4-ECoG1024/sub-YBT-Rat4-ECoG1024_ses-20201030T141125_ecephys.nwb: 5 issues
+2026-12-22 14:33:04,980 [    INFO] [18/36] sub-YBT-Rat1-ECoG1024/sub-YBT-Rat1-ECoG1024_ses-20200317T104800_ecephys.nwb: 5 issues
+2026-12-22 14:33:06,283 [    INFO] [19/36] sub-YBT-Rat1-ECoG1024/sub-YBT-Rat1-ECoG1024_ses-20200317T105921_ecephys.nwb: 5 issues
+2026-12-22 14:33:06,351 [    INFO] [20/36] sub-YBT-Rat1-ECoG1024/sub-YBT-Rat1-ECoG1024_ses-20200317T102302_ecephys.nwb: 4 issues
+2026-12-22 14:33:06,415 [    INFO] [21/36] sub-YBT-Rat1-ECoG1024/sub-YBT-Rat1-ECoG1024_ses-20200317T105715_ecephys.nwb: 5 issues
+2026-12-22 14:33:07,234 [    INFO] [22/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T143959_ecephys.nwb: 5 issues
+2026-12-22 14:33:07,266 [    INFO] [23/36] sub-YBT-Rat1-ECoG1024/sub-YBT-Rat1-ECoG1024_ses-20200317T105013_ecephys.nwb: 5 issues
+2026-12-22 14:33:07,842 [    INFO] [24/36] sub-YBT-Rat1-ECoG1024/sub-YBT-Rat1-ECoG1024_ses-20200317T105411_ecephys.nwb: 5 issues
+2026-12-22 14:33:10,468 [    INFO] [25/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T151530_ecephys.nwb: 5 issues
+2026-12-22 14:33:12,692 [    INFO] [26/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T151339_ecephys.nwb: 5 issues
+2026-12-22 14:33:13,849 [    INFO] [27/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T144508_ecephys.nwb: 5 issues
+2026-12-22 14:33:14,593 [    INFO] [28/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T144139_ecephys.nwb: 5 issues
+2026-12-22 14:33:15,106 [    INFO] [29/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T150037_ecephys.nwb: 5 issues
+2026-12-22 14:33:15,156 [    INFO] [30/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T142248_ecephys.nwb: 4 issues
+2026-12-22 14:33:15,205 [    INFO] [31/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T145821_ecephys.nwb: 5 issues
+2026-12-22 14:33:15,436 [    INFO] [32/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T153051_ecephys.nwb: 5 issues
+2026-12-22 14:33:18,458 [    INFO] [33/36] sub-YBT-Rat2-ECoG1024/sub-YBT-Rat2-ECoG1024_ses-20200317T152654_ecephys.nwb: 5 issues
+2026-12-22 14:33:20,621 [    INFO] [34/36] sub-YBT-Rat3-ECoG1024/sub-YBT-Rat3-ECoG1024_ses-20200604T160906_ecephys.nwb: 5 issues
+2026-12-22 14:33:22,161 [    INFO] [35/36] sub-YBT-Rat3-ECoG1024/sub-YBT-Rat3-ECoG1024_ses-20200604T160742_ecephys.nwb: 5 issues
+2026-12-22 14:33:22,490 [    INFO] [36/36] sub-YBT-Rat3-ECoG1024/sub-YBT-Rat3-ECoG1024_ses-20200604T161039_ecephys.nwb: 5 issues
+2026-12-22 14:33:23,680 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 214
+By severity:
+  ERROR: 36
+  WARNING: 142
+  INFO: 36
+By validator:
+  nwbinspector: 178
+  dandi: 36
+By standard:
+  N/A: 178
+  DANDI-LAYOUT: 36
+2026-12-22 14:33:23,680 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.32.30Z-4061.log
+2026-12-22 14:33:24,404 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.33.24Z-13623.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
